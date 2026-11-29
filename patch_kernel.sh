@@ -20,10 +20,16 @@ else
     RESET=''
 fi
 
-info() { printf '%b%s%b\n' "$BLUE" "$1" "$RESET"; }
-ok() { printf '%b%s%b\n' "$GREEN" "$1" "$RESET"; }
-warn() { printf '%b%s%b\n' "$YELLOW" "$1" "$RESET"; }
-err() { printf '%b%s%b\n' "$RED" "$1" "$RESET" >&2; }
+cecho() {
+    local color=$1
+    shift
+    command echo -e "${!color}$@${RESET}"
+}
+
+info() { cecho BLUE "$1"; }
+ok() { cecho GREEN "$1"; }
+warn() { cecho YELLOW "$1"; }
+err() { cecho RED "$1" >&2; }
 
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 REPO_ROOT="${1:-}"
@@ -46,9 +52,9 @@ elif [ "$GIT" = "nogit" ]; then
 fi
 
 echo
-printf '%b=======================================================%b\n' "$CYAN" "$RESET"
-printf '%b  Kernel Repository: %s%b\n' "$BOLD" "$REPO_ROOT" "$RESET"
-printf '%b=======================================================%b\n' "$CYAN" "$RESET"
+cecho CYAN '======================================================='
+cecho BOLD "  Kernel Repository: $REPO_ROOT"
+cecho CYAN '======================================================='
 echo
 
 info "[1/4] Applying patches..."
