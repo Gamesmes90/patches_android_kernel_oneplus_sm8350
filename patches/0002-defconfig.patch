@@ -11,7 +11,7 @@ index 44b37a247f0a..ef7065ab4f76 100644
 diff --git a/arch/arm64/configs/vendor/lahaina-qgki_defconfig b/arch/arm64/configs/vendor/lahaina-qgki_defconfig
 --- a/arch/arm64/configs/vendor/lahaina-qgki_defconfig
 +++ b/arch/arm64/configs/vendor/lahaina-qgki_defconfig
-@@ -982,3 +982,45 @@ CONFIG_CORESIGHT_HWEVENT=y
+@@ -982,3 +982,44 @@ CONFIG_CORESIGHT_HWEVENT=y
  CONFIG_CORESIGHT_DUMMY=y
  CONFIG_CORESIGHT_REMOTE_ETM=y
  CONFIG_CORESIGHT_TGU=y
@@ -46,7 +46,6 @@ diff --git a/arch/arm64/configs/vendor/lahaina-qgki_defconfig b/arch/arm64/confi
 +CONFIG_NET_SOCK_MSG=y
 +
 +# CPU
-+CONFIG_UCLAMP_BUCKETS_COUNT=20
 +CONFIG_PM_OPP=y
 +CONFIG_SCHED_BORE=y
 +CONFIG_HZ_250=y
