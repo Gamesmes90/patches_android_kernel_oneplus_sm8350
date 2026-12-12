@@ -4,9 +4,9 @@ This repository contains scripts and patches for [lemonade/lemonadep kernel](htt
 ### Features
 The compiled kernel will have the following features
 - [BORE Scheduler](./patches/0001-BORE-scheduler.patch)
-- [Droidspaces](./patches/0001-Droidspaces-support.patch)
+- [Droidspaces](./patches/0003-Droidspaces-support.patch)
 - [BakaSU](https://github.com/Baka-SU/BakaSU) with [SUSFS Inline Hook](https://bakasu.org/guide/build#susfs)
-- [Custom Defconfig](./patches/0001-defconfig.patch)
+- [Custom Defconfig](./patches/0002-defconfig.patch)
 
 
 ### Usage
