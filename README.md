@@ -7,6 +7,8 @@ The compiled kernel will have the following features
 - [Droidspaces](./patches/0003-Droidspaces-support.patch)
 - [BakaSU](https://github.com/Baka-SU/BakaSU) with [SUSFS Inline Hook](https://bakasu.org/guide/build#susfs)
 - [Custom Defconfig](./patches/0002-defconfig.patch)
+- [USB 2 Fast Charge](./patches/0004-oplus_chg-charger-Implement-usb2-fast-charge-mode.patch) [From crDroid](https://github.com/crdroidandroid/android_kernel_oneplus_sm8350/commit/ecd4fd900611)
+- [Haptic Level Adjustment](./patches/0005-aw8697-Add-haptic-level-adjustment.patch) [From crDroid](https://github.com/crdroidandroid/android_kernel_oneplus_sm8350/commit/e24e38bde9bab3ef15f53e666ab6ed574d676da3)
 
 
 ### Usage
